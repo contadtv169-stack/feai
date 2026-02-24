@@ -1,0 +1,14 @@
+﻿{
+  "expo": {
+    "name": "FEAI",
+    "slug": "feai",
+    "scheme": "feai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android", "web"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "plugins": ["expo-router"]
+  }
+}
